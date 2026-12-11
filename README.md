@@ -101,5 +101,8 @@ Flight delays represent one of the most expensive operational challenges in avia
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+   git clone [https://github.com/Sanjeevkumar-cs/airline-analysis.git]
+   ```
+   ```
    cd <your-repo-name>
+   ```
